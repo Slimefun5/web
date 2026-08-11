@@ -1,0 +1,38 @@
+/* Shared Slimefun palette applied over the Java 8 standard doclet. Values are hardcoded because
+   the doclet loads this file standalone and cannot reliably @import tokens.css. */
+body { background-color: #ffffff; color: #1b1f24; font-family: "Noto Sans", -apple-system, Segoe UI, Roboto, Helvetica, Arial, sans-serif; }
+a:link, a:visited { color: #2ea043; }
+a:hover, a:active { color: #24803a; }
+.title { color: #1b1f24; }
+.header, .footer, .subTitle { color: #1b1f24; }
+
+.topNav, .bottomNav { background-color: #2ea043; }
+.subNav { background-color: #eaf6ec; border-bottom: 1px solid #e3e6ea; }
+.topNav a:link, .topNav a:visited, .bottomNav a:link, .bottomNav a:visited { color: #ffffff; }
+.navBarCell1Rev { background-color: #175e28; color: #ffffff; }
+
+.overviewSummary caption span, .memberSummary caption span, .typeSummary caption span,
+.useSummary caption span, .constantsSummary caption span, .deprecatedSummary caption span,
+.requiresSummary caption span, .packagesSummary caption span {
+  background-color: #2ea043; color: #ffffff;
+}
+.altColor, .altColor th { background-color: #f6f7f9; }
+.rowColor, .rowColor th { background-color: #ffffff; }
+.overviewSummary td, .memberSummary td, .typeSummary td { border-color: #e3e6ea; }
+caption { color: #ffffff; }
+
+pre, code, tt { background-color: #f6f7f9; }
+.blockList, .contentContainer { color: #1b1f24; }
+
+@media (prefers-color-scheme: dark) {
+  body { background-color: #0d1117; color: #e6edf3; }
+  a:link, a:visited { color: #3fb950; }
+  a:hover, a:active { color: #56d364; }
+  .title, .header, .footer, .subTitle, .blockList, .contentContainer { color: #e6edf3; }
+  .topNav, .bottomNav { background-color: #216e32; }
+  .subNav { background-color: #17251b; border-bottom-color: #262c34; }
+  .altColor, .altColor th { background-color: #161b22; }
+  .rowColor, .rowColor th { background-color: #0d1117; }
+  .overviewSummary td, .memberSummary td, .typeSummary td { border-color: #262c34; color: #e6edf3; }
+  pre, code, tt { background-color: #161b22; color: #e6edf3; }
+}
