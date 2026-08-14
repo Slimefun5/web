@@ -6,20 +6,34 @@ a:hover, a:active { color: #24803a; }
 .title { color: #1b1f24; }
 .header, .footer, .subTitle { color: #1b1f24; }
 
-.topNav, .bottomNav { background-color: #2ea043; }
+.topNav, .bottomNav { background-color: #f6f7f9; color: #1b1f24; }
+.topNav { border-bottom: 3px solid #2ea043; }
+.bottomNav { border-top: 3px solid #2ea043; }
 .subNav { background-color: #eaf6ec; border-bottom: 1px solid #e3e6ea; }
-.topNav a:link, .topNav a:visited, .bottomNav a:link, .bottomNav a:visited { color: #ffffff; }
+.topNav a:link, .topNav a:visited, .bottomNav a:link, .bottomNav a:visited { color: #175e28; }
 .navBarCell1Rev { background-color: #175e28; color: #ffffff; }
 
 .overviewSummary caption span, .memberSummary caption span, .typeSummary caption span,
 .useSummary caption span, .constantsSummary caption span, .deprecatedSummary caption span,
 .requiresSummary caption span, .packagesSummary caption span {
-  background-color: #2ea043; color: #ffffff;
+  background-color: #eaf6ec; color: #175e28;
 }
+.overviewSummary caption a:link, .memberSummary caption a:link, .typeSummary caption a:link,
+.useSummary caption a:link, .constantsSummary caption a:link, .deprecatedSummary caption a:link,
+.requiresSummary caption a:link, .packagesSummary caption a:link,
+.overviewSummary caption a:visited, .memberSummary caption a:visited, .typeSummary caption a:visited,
+.useSummary caption a:visited, .constantsSummary caption a:visited, .deprecatedSummary caption a:visited,
+.requiresSummary caption a:visited, .packagesSummary caption a:visited {
+  color: #175e28;
+}
+/* Method Summary's tab pills keep their own doclet-drawn orange/blue fill at higher CSS
+   specificity than the rule above, so their text must stay white rather than inherit our green. */
+.memberSummary caption span.activeTableTab span { color: #ffffff; }
+.memberSummary caption span.tableTab a:link, .memberSummary caption span.tableTab a:visited { color: #ffffff; }
 .altColor, .altColor th { background-color: #f6f7f9; }
 .rowColor, .rowColor th { background-color: #ffffff; }
 .overviewSummary td, .memberSummary td, .typeSummary td { border-color: #e3e6ea; }
-caption { color: #ffffff; }
+caption { color: #175e28; border-bottom: 3px solid #2ea043; }
 
 pre, code, tt { background-color: #f6f7f9; }
 .blockList, .contentContainer { color: #1b1f24; }
@@ -29,10 +43,27 @@ pre, code, tt { background-color: #f6f7f9; }
   a:link, a:visited { color: #3fb950; }
   a:hover, a:active { color: #56d364; }
   .title, .header, .footer, .subTitle, .blockList, .contentContainer { color: #e6edf3; }
-  .topNav, .bottomNav { background-color: #216e32; }
+  .topNav, .bottomNav { background-color: #161b22; color: #e6edf3; }
+  .topNav { border-bottom-color: #3fb950; }
+  .bottomNav { border-top-color: #3fb950; }
   .subNav { background-color: #17251b; border-bottom-color: #262c34; }
+  .topNav a:link, .topNav a:visited, .bottomNav a:link, .bottomNav a:visited { color: #3fb950; }
   .altColor, .altColor th { background-color: #161b22; }
   .rowColor, .rowColor th { background-color: #0d1117; }
   .overviewSummary td, .memberSummary td, .typeSummary td { border-color: #262c34; color: #e6edf3; }
+  .overviewSummary caption span, .memberSummary caption span, .typeSummary caption span,
+  .useSummary caption span, .constantsSummary caption span, .deprecatedSummary caption span,
+  .requiresSummary caption span, .packagesSummary caption span {
+    background-color: #17251b; color: #3fb950;
+  }
+  .overviewSummary caption a:link, .memberSummary caption a:link, .typeSummary caption a:link,
+  .useSummary caption a:link, .constantsSummary caption a:link, .deprecatedSummary caption a:link,
+  .requiresSummary caption a:link, .packagesSummary caption a:link,
+  .overviewSummary caption a:visited, .memberSummary caption a:visited, .typeSummary caption a:visited,
+  .useSummary caption a:visited, .constantsSummary caption a:visited, .deprecatedSummary caption a:visited,
+  .requiresSummary caption a:visited, .packagesSummary caption a:visited {
+    color: #3fb950;
+  }
+  caption { color: #3fb950; border-bottom-color: #3fb950; }
   pre, code, tt { background-color: #161b22; color: #e6edf3; }
 }
