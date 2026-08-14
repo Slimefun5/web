@@ -3,13 +3,14 @@ body { margin: 0; background: var(--bg); color: var(--text); font: 15px/1.55 var
 
 .sf-header {
   display: flex; align-items: center; justify-content: space-between; gap: 1rem;
+  flex-wrap: wrap;
   padding: .85rem 1.25rem; background: var(--surface); border-bottom: 1px solid var(--border);
   position: sticky; top: 0; z-index: 10;
 }
 .sf-brand { display: flex; align-items: center; gap: .6rem; color: var(--text); text-decoration: none; font-size: 1.1rem; }
 .sf-brand img { border-radius: 8px; }
 .sf-brand strong { color: var(--accent); font-weight: 700; }
-.sf-links { display: flex; gap: 1.1rem; flex-wrap: wrap; }
+.sf-links { display: flex; gap: 1.1rem; flex-wrap: wrap; row-gap: .3rem; }
 .sf-links a { color: var(--muted); text-decoration: none; font-size: .9rem; }
 .sf-links a:hover { color: var(--text); }
 
