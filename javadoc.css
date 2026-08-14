@@ -53,7 +53,11 @@ pre, code, tt { background-color: #f6f7f9; }
   .bottomNav a:link, .bottomNav a:visited, .bottomNav a:hover, .bottomNav a:active { color: #3fb950; }
   .altColor, .altColor th { background-color: #161b22; }
   .rowColor, .rowColor th { background-color: #0d1117; }
+  .overviewSummary, .memberSummary, .typeSummary, .useSummary, .constantsSummary, .deprecatedSummary {
+    border-color: #262c34;
+  }
   .overviewSummary td, .memberSummary td, .typeSummary td { border-color: #262c34; color: #e6edf3; }
+  th.colFirst, th.colLast, th.colOne, .constantsSummary th { background-color: #161b22; color: #e6edf3; }
   .overviewSummary caption span, .memberSummary caption span, .typeSummary caption span,
   .useSummary caption span, .constantsSummary caption span, .deprecatedSummary caption span,
   .requiresSummary caption span, .packagesSummary caption span {
@@ -69,5 +73,21 @@ pre, code, tt { background-color: #f6f7f9; }
     color: #3fb950;
   }
   caption { color: #3fb950; border-bottom-color: #3fb950; }
+
+  ul.blockList ul.blockList li.blockList, ul.blockList ul.blockListLast li.blockList {
+    background-color: #161b22; border-color: #262c34;
+  }
+  ul.blockList ul.blockList ul.blockList li.blockList, ul.blockList ul.blockList ul.blockListLast li.blockList {
+    background-color: #0d1117;
+  }
+  div.details ul.blockList ul.blockList ul.blockList li.blockList h4, div.details ul.blockList ul.blockList ul.blockListLast li.blockList h4,
+  ul.blockList ul.blockList ul.blockList li.blockList h3 {
+    background-color: #17251b; border-color: #262c34; color: #3fb950;
+  }
+  .block { color: #c9d1d9; }
+  .contentContainer .description dl dt, .contentContainer .details dl dt, .serializedFormContainer dl dt {
+    color: #9aa4ae;
+  }
+
   pre, code, tt { background-color: #161b22; color: #e6edf3; }
 }
