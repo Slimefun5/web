@@ -2,7 +2,7 @@
    the doclet loads this file standalone and cannot reliably @import tokens.css. */
 body { background-color: #ffffff; color: #1b1f24; font-family: "Noto Sans", -apple-system, Segoe UI, Roboto, Helvetica, Arial, sans-serif; }
 a:link, a:visited { color: #2ea043; }
-a:hover, a:active { color: #24803a; }
+a:hover, a:active, a:focus { color: #24803a; }
 .title { color: #1b1f24; }
 .header, .footer, .subTitle { color: #1b1f24; }
 
@@ -10,7 +10,8 @@ a:hover, a:active { color: #24803a; }
 .topNav { border-bottom: 3px solid #2ea043; }
 .bottomNav { border-top: 3px solid #2ea043; }
 .subNav { background-color: #eaf6ec; border-bottom: 1px solid #e3e6ea; }
-.topNav a:link, .topNav a:visited, .bottomNav a:link, .bottomNav a:visited { color: #175e28; }
+.topNav a:link, .topNav a:visited, .topNav a:hover, .topNav a:active,
+.bottomNav a:link, .bottomNav a:visited, .bottomNav a:hover, .bottomNav a:active { color: #175e28; }
 .navBarCell1Rev { background-color: #175e28; color: #ffffff; }
 
 .overviewSummary caption span, .memberSummary caption span, .typeSummary caption span,
@@ -23,13 +24,14 @@ a:hover, a:active { color: #24803a; }
 .requiresSummary caption a:link, .packagesSummary caption a:link,
 .overviewSummary caption a:visited, .memberSummary caption a:visited, .typeSummary caption a:visited,
 .useSummary caption a:visited, .constantsSummary caption a:visited, .deprecatedSummary caption a:visited,
-.requiresSummary caption a:visited, .packagesSummary caption a:visited {
+.requiresSummary caption a:visited, .packagesSummary caption a:visited,
+.memberSummary caption a:hover, .memberSummary caption a:active {
   color: #175e28;
 }
-/* Method Summary's tab pills keep their own doclet-drawn orange/blue fill at higher CSS
-   specificity than the rule above, so their text must stay white rather than inherit our green. */
-.memberSummary caption span.activeTableTab span { color: #ffffff; }
-.memberSummary caption span.tableTab a:link, .memberSummary caption span.tableTab a:visited { color: #ffffff; }
+/* Matches the doclet's own tab-pill selectors at equal specificity; being appended after the
+   doclet's stylesheet lets these win the cascade tie without !important. */
+.memberSummary caption span.activeTableTab span { background-color: #175e28; color: #ffffff; }
+.memberSummary caption span.tableTab span { background-color: transparent; }
 .altColor, .altColor th { background-color: #f6f7f9; }
 .rowColor, .rowColor th { background-color: #ffffff; }
 .overviewSummary td, .memberSummary td, .typeSummary td { border-color: #e3e6ea; }
@@ -41,13 +43,14 @@ pre, code, tt { background-color: #f6f7f9; }
 @media (prefers-color-scheme: dark) {
   body { background-color: #0d1117; color: #e6edf3; }
   a:link, a:visited { color: #3fb950; }
-  a:hover, a:active { color: #56d364; }
+  a:hover, a:active, a:focus { color: #56d364; }
   .title, .header, .footer, .subTitle, .blockList, .contentContainer { color: #e6edf3; }
   .topNav, .bottomNav { background-color: #161b22; color: #e6edf3; }
   .topNav { border-bottom-color: #3fb950; }
   .bottomNav { border-top-color: #3fb950; }
   .subNav { background-color: #17251b; border-bottom-color: #262c34; }
-  .topNav a:link, .topNav a:visited, .bottomNav a:link, .bottomNav a:visited { color: #3fb950; }
+  .topNav a:link, .topNav a:visited, .topNav a:hover, .topNav a:active,
+  .bottomNav a:link, .bottomNav a:visited, .bottomNav a:hover, .bottomNav a:active { color: #3fb950; }
   .altColor, .altColor th { background-color: #161b22; }
   .rowColor, .rowColor th { background-color: #0d1117; }
   .overviewSummary td, .memberSummary td, .typeSummary td { border-color: #262c34; color: #e6edf3; }
@@ -61,7 +64,8 @@ pre, code, tt { background-color: #f6f7f9; }
   .requiresSummary caption a:link, .packagesSummary caption a:link,
   .overviewSummary caption a:visited, .memberSummary caption a:visited, .typeSummary caption a:visited,
   .useSummary caption a:visited, .constantsSummary caption a:visited, .deprecatedSummary caption a:visited,
-  .requiresSummary caption a:visited, .packagesSummary caption a:visited {
+  .requiresSummary caption a:visited, .packagesSummary caption a:visited,
+  .memberSummary caption a:hover, .memberSummary caption a:active {
     color: #3fb950;
   }
   caption { color: #3fb950; border-bottom-color: #3fb950; }
